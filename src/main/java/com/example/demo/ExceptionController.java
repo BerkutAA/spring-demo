@@ -3,7 +3,7 @@ package com.example.demo;
 import jakarta.persistence.EntityNotFoundException;
 import org.springframework.http.HttpStatus;
 import org.springframework.web.bind.annotation.*;
-import com.example.demo.ExceptionResponse;
+
 
 @RestControllerAdvice
 public class ExceptionController {
